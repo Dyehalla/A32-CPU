@@ -1,0 +1,13 @@
+# Verilator build artifacts
+obj_dir/
+*.o
+*.d
+*.vcd
+*.fst
+*.a
+*.so
+
+# Simulator binaries
+Vtb
+Vtb_*
+sim
